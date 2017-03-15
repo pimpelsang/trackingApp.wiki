@@ -8,3 +8,7 @@
 6. Heroku, node express + postgres + jsonb
 7. Google app engine + Go + some managed db
 8. Meteor
+
+
+# Prototype
+For prototype nr 6 for simplicity and familiar tools
