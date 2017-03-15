@@ -1,6 +1,9 @@
 **Tracking app** is experimental pipedrive extension to extend pipedrive usage outside sales department. Helps customer communication with self service information system which should save company's sales and customer support time.
 
-It is built just to learn new platforms and tools, methods.
+...just to learn new platforms and tools, methods.
+
+![](https://memecrunch.com/meme/16UQX/say-are-we-there-yet/image.jpg?w=400&c=1)
+
 
 # Example use case:
 
